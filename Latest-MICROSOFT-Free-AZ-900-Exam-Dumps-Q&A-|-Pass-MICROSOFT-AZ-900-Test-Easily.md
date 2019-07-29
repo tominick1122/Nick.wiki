@@ -14,14 +14,16 @@ Just by following the simplest instructions of AZ-900 Exam Questions Answers Dum
 ## Why dumpsdownload Is Your Best Choice to You Pass Microsoft Azure Fundamentals Exam?
 
 There is not a single doubt that dumpsdownload has helped many students like you to reach their goals. Throughout the years of service, our AZ-900 Dumps stood apart in both quality and standard. Other than training the candidate is a similar environment as that of the real exam, Our AZ-900 Dumps PDF benefit you in so many ways. Some of the apparent reasons for dumpsdownload being the wisest choice to get AZ-900 Question Answers are as below:
-•	Easy & Simple AZ-900 Dumps
-•	Access to A Wide Range of [AZ-900 Exam Questions Dumps](http://dumpsdownload.com/az-900-questions-pdf.html)
-•	Verified AZ-900 Question Answers
-•	Free Features i.e. 90 Days Updates & Demo
-•	Affordable Rates & Handsome Discounts
-•	Quick & Secure Access to AZ-900 Exam Dumps Q&A
-•	User-Friendly & Interactive Interface
-•	24/7 Live Customers Support Service
+
+* 	Easy & Simple AZ-900 Dumps
+* 	Access to A Wide Range of [AZ-900 Exam Questions Dumps](http://dumpsdownload.com/az-900-questions-pdf.html)
+* 	Verified AZ-900 Question Answers
+* 	Free Features i.e. 90 Days Updates & Demo
+* 	Affordable Rates & Handsome Discounts
+*	Quick & Secure Access to AZ-900 Exam Dumps Q&A
+* 	User-Friendly & Interactive Interface
+* 	24/7 Live Customers Support Service
+
 We consider the best of our customers and provide all that is necessary to reach their goals. Dumpsdownload makes sure you get the best quality and latest AZ-900 Exam Dumps Q&A to prepare for your exam. Don’t wait too long and order your set of AZ-900 Dumps Questions now!!
 
 http://dumpsdownload.com/az-900-questions-pdf.html
